@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% block title %}Choose a language - WordJump{% endblock %}
+
+{% block extra_style %}
+        .language-grid {
+            display: grid;
+            gap: 12px;
+            margin: 24px 0 8px;
+        }
+
+        .language-option {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            width: 100%;
+            padding: 16px 18px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            background: #fafafa;
+            font: inherit;
+            color: var(--text-color);
+            text-align: left;
+            cursor: pointer;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .language-option:hover,
+        .language-option:focus-visible {
+            border-color: var(--primary-color);
+            background: #eef5fc;
+            outline: none;
+        }
+
+        .language-option.is-current {
+            border-color: var(--primary-color);
+        }
+
+        .language-flag {
+            font-size: 2rem;
+            line-height: 1;
+        }
+
+        .language-name {
+            display: block;
+            font-size: 1.15rem;
+            font-weight: bold;
+        }
+
+        .language-native {
+            color: #888;
+            font-weight: normal;
+            margin-left: 6px;
+        }
+
+        .language-blurb {
+            display: block;
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 2px;
+        }
+
+        .current-tag {
+            margin-left: auto;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+{% endblock %}
+
+{% block content %}
+<h1>What do you want to learn?</h1>
+<p>Pick a language to study. You can switch any time from the top bar.</p>
+
+<form method="post" class="language-grid">
+    {% csrf_token %}
+    <input type="hidden" name="next" value="{{ next }}">
+
+    {% for lang in languages %}
+        <button type="submit" name="language" value="{{ lang.code }}"
+                class="language-option{% if lang.code == selected %} is-current{% endif %}">
+            <span class="language-flag" aria-hidden="true">{{ lang.flag }}</span>
+            <span>
+                <span class="language-name">
+                    {{ lang.name }}
+                    <span class="language-native" lang="{{ lang.code }}">{{ lang.native_name }}</span>
+                </span>
+                <span class="language-blurb">{{ lang.blurb }}</span>
+            </span>
+            {% if lang.code == selected %}
+                <span class="current-tag">Current</span>
+            {% endif %}
+        </button>
+    {% endfor %}
+</form>
+{% endblock %}

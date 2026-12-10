@@ -1,0 +1,501 @@
+foreign_word,translation,part_of_speech,example_sentence,level
+nie,no; not,Particle,Nie wiem. — I don't know.,TOP100
+być,to be,Verb,Jestem w domu. — I'm at home.,TOP100
+i,and,Conjunction,Kawa i herbata. — Coffee and tea.,TOP100
+w,in; at,Preposition,Mieszkam w Polsce. — I live in Poland.,TOP100
+się,oneself (reflexive particle),Pronoun,Uczę się polskiego. — I'm learning Polish.,TOP100
+na,on; at; for,Preposition,Książka jest na stole. — The book is on the table.,TOP100
+to,this; that; it,Pronoun,To jest mój dom. — This is my house.,TOP100
+że,that,Conjunction,"Wiem, że masz rację. — I know that you're right.",TOP100
+z,with; from,Preposition,Idę z mamą. — I'm going with mum.,TOP100
+co,what,Pronoun,Co robisz? — What are you doing?,TOP100
+ja,I,Pronoun,Ja jestem Anna. — I am Anna.,TOP100
+do,to; into; until,Preposition,Jadę do Krakowa. — I'm going to Kraków.,TOP100
+ten,this (masculine),Pronoun,Ten samochód jest nowy. — This car is new.,TOP100
+tak,yes; so,Particle,"Tak, rozumiem. — Yes, I understand.",TOP100
+ty,you (singular),Pronoun,Ty jesteś moim przyjacielem. — You are my friend.,TOP100
+on,he; it,Pronoun,On pracuje w banku. — He works in a bank.,TOP100
+mieć,to have,Verb,Mam dwa koty. — I have two cats.,TOP100
+a,and; but; whereas,Conjunction,"Ja piję kawę, a ty herbatę. — I drink coffee, and you drink tea.",TOP100
+jak,how; like; as,Adverb,Jak się masz? — How are you?,TOP100
+ale,but,Conjunction,"Jest zimno, ale słonecznie. — It's cold but sunny.",TOP100
+o,about; at (time),Preposition,Mówimy o filmie. — We're talking about the film.,TOP100
+mój,my; mine,Pronoun,To jest mój brat. — This is my brother.,TOP100
+już,already,Adverb,Już jadłem. — I've already eaten.,TOP100
+my,we,Pronoun,My mieszkamy tutaj. — We live here.,TOP100
+wszystko,everything,Pronoun,Wszystko jest w porządku. — Everything is fine.,TOP100
+móc,to be able to; can,Verb,Czy mogę wejść? — May I come in?,TOP100
+tylko,only; just,Particle,Mam tylko chwilę. — I only have a moment.,TOP100
+czy,whether; (yes/no question word),Particle,Czy masz czas? — Do you have time?,TOP100
+wiedzieć,to know (a fact),Verb,"Nie wiem, gdzie on jest. — I don't know where he is.",TOP100
+po,after; along; in (a language),Preposition,Po obiedzie idę spać. — After lunch I'm going to sleep.,TOP100
+dla,for,Preposition,Mam coś dla ciebie. — I have something for you.,TOP100
+jeszcze,still; yet; more,Adverb,Jeszcze nie wiem. — I don't know yet.,TOP100
+tu,here,Adverb,Czekam tu na ciebie. — I'm waiting here for you.,TOP100
+ona,she; it,Pronoun,Ona jest lekarką. — She is a doctor.,TOP100
+jego,his; him; its,Pronoun,Jego żona jest Polką. — His wife is Polish.,TOP100
+jej,her; hers,Pronoun,Jej brat jest wysoki. — Her brother is tall.,TOP100
+chcieć,to want,Verb,Chcę pić. — I want to drink.,TOP100
+wy,you (plural),Pronoun,Wy jesteście z Polski? — Are you (all) from Poland?,TOP100
+dobrze,well; OK,Adverb,Dobrze się czuję. — I feel well.,TOP100
+od,from; since,Preposition,Pracuję od rana. — I've been working since morning.,TOP100
+który,which; who; that,Pronoun,Który dom jest twój? — Which house is yours?,TOP100
+jeśli,if,Conjunction,"Jeśli chcesz, pójdziemy razem. — If you want, we'll go together.",TOP100
+bardzo,very; very much,Adverb,Bardzo dziękuję. — Thank you very much.,TOP100
+coś,something,Pronoun,Chcę ci coś powiedzieć. — I want to tell you something.,TOP100
+teraz,now,Adverb,Teraz nie mam czasu. — I don't have time now.,TOP100
+tam,there,Adverb,Mój dom jest tam. — My house is over there.,TOP100
+przez,through; across; for (a time),Preposition,Idziemy przez park. — We're walking through the park.,TOP100
+za,behind; for; in (time),Preposition,Wrócę za godzinę. — I'll be back in an hour.,TOP100
+iść,to go (on foot),Verb,Idę do szkoły. — I'm going to school.,TOP100
+musieć,to have to; must,Verb,Muszę już iść. — I have to go now.,TOP100
+swój,one's own,Pronoun,Każdy ma swój pokój. — Everyone has their own room.,TOP100
+też,also; too,Particle,Ja też cię kocham. — I love you too.,TOP100
+kto,who,Pronoun,Kto to jest? — Who is that?,TOP100
+robić,to do; to make,Verb,Co robisz wieczorem? — What are you doing this evening?,TOP100
+by,would (conditional particle),Particle,Chciałbym kawę. — I would like a coffee.,TOP100
+gdzie,where,Adverb,Gdzie jest dworzec? — Where is the station?,TOP100
+dobry,good,Adjective,On jest dobrym kucharzem. — He's a good cook.,TOP100
+kiedy,when,Adverb,Kiedy przyjedziesz? — When will you come?,TOP100
+mówić,to speak; to say,Verb,Mówię trochę po polsku. — I speak a little Polish.,TOP100
+nic,nothing,Pronoun,Nic nie widzę. — I can't see anything.,TOP100
+można,one can; it's allowed,Verb (impersonal),Czy można tu palić? — Is smoking allowed here?,TOP100
+dziękować,to thank,Verb,Dziękuję za wszystko. — Thank you for everything.,TOP100
+no,well; yeah,Particle,"No, nie wiem. — Well, I don't know.",TOP100
+cały,whole; entire,Adjective,Pracowałem cały dzień. — I worked the whole day.,TOP100
+nasz,our; ours,Pronoun,To jest nasz nauczyciel. — This is our teacher.,TOP100
+pan,"sir; Mr; you (formal, to a man)",Noun,"Czy pan mówi po angielsku? — Do you speak English, sir?",TOP100
+pani,"madam; Mrs; you (formal, to a woman)",Noun,"Dzień dobry, pani Anno! — Good morning, Mrs Anna!",TOP100
+bo,because,Conjunction,"Zostaję w domu, bo pada. — I'm staying home because it's raining.",TOP100
+więc,so; therefore,Conjunction,"Jestem zmęczony, więc idę spać. — I'm tired, so I'm going to bed.",TOP100
+żeby,so that; in order to,Conjunction,"Uczę się, żeby zdać egzamin. — I'm studying in order to pass the exam.",TOP100
+zrobić,to do; to make (perfective),Verb,Zrobię obiad. — I'll make lunch.,TOP100
+wiele,many; much,Numeral,Wiele osób tu mieszka. — Many people live here.,TOP100
+dzień,day,Noun,Miłego dnia! — Have a nice day!,TOP100
+człowiek,person; human being,Noun,To dobry człowiek. — He's a good person.,TOP100
+ich,their; them,Pronoun,To jest ich samochód. — This is their car.,TOP100
+twój,your; yours (singular),Pronoun,Twój pomysł jest świetny. — Your idea is great.,TOP100
+wszyscy,everyone; all,Pronoun,Wszyscy są tutaj. — Everyone is here.,TOP100
+trzeba,it is necessary; one must,Verb (impersonal),Trzeba kupić chleb. — We need to buy bread.,TOP100
+może,maybe; perhaps,Particle,Może jutro. — Maybe tomorrow.,TOP100
+sam,alone; oneself; same,Pronoun,Mieszkam sam. — I live alone.,TOP100
+czas,time,Noun,Nie mam czasu. — I don't have time.,TOP100
+widzieć,to see,Verb,Widzę morze. — I can see the sea.,TOP100
+rok,year,Noun,Za rok jadę do Polski. — In a year I'm going to Poland.,TOP100
+jeden,one,Numeral,Mam jednego brata. — I have one brother.,TOP100
+dwa,two,Numeral,Mam dwa psy. — I have two dogs.,TOP100
+trochę,a little; a bit,Adverb,Daj mi trochę wody. — Give me a bit of water.,TOP100
+zawsze,always,Adverb,Zawsze mówię prawdę. — I always tell the truth.,TOP100
+nigdy,never,Adverb,Nigdy tam nie byłem. — I've never been there.,TOP100
+dom,house; home,Noun,Wracam do domu. — I'm going back home.,TOP100
+dziecko,child,Noun,Mają jedno dziecko. — They have one child.,TOP100
+kobieta,woman,Noun,Ta kobieta jest moją sąsiadką. — That woman is my neighbour.,TOP100
+mężczyzna,man,Noun,Ten mężczyzna jest wysoki. — That man is tall.,TOP100
+praca,work; job,Noun,Szukam pracy. — I'm looking for a job.,TOP100
+dużo,a lot; much; many,Adverb,Dużo pracuję. — I work a lot.,TOP100
+dziś,today,Adverb,Dziś mam urodziny. — It's my birthday today.,TOP100
+jutro,tomorrow,Adverb,Do zobaczenia jutro! — See you tomorrow!,TOP100
+proszę,please; here you are; you're welcome,Particle,"Proszę, usiądź. — Please, sit down.",TOP100
+przepraszać,to apologise; (przepraszam) excuse me / sorry,Verb,"Przepraszam, gdzie jest toaleta? — Excuse me, where is the toilet?",TOP100
+cześć,hi; bye,Interjection,"Cześć, jak leci? — Hi, how's it going?",TOP100
+kochać,to love,Verb,Kocham cię. — I love you.,TOP100
+mały,small; little,Adjective,Mam małego psa. — I have a small dog.,TOP250
+duży,big; large,Adjective,To duży problem. — That's a big problem.,TOP250
+nowy,new,Adjective,Kupiłem nowy telefon. — I bought a new phone.,TOP250
+wczoraj,yesterday,Adverb,Wczoraj padał deszcz. — It rained yesterday.,TOP250
+dzięki,thanks; thanks to,Interjection,Dzięki za kawę! — Thanks for the coffee!,TOP250
+wtedy,then; at that time,Adverb,Wtedy byłem młody. — I was young then.,TOP250
+znowu,again,Adverb,Znowu pada. — It's raining again.,TOP250
+jakiś,some; some kind of,Pronoun,Jakiś pan do ciebie. — There's a gentleman here to see you.,TOP250
+kilka,a few; several,Numeral,Mam kilka pytań. — I have a few questions.,TOP250
+temu,ago,Adverb,Byłem tam rok temu. — I was there a year ago.,TOP250
+jednak,however; after all,Conjunction,Jednak zostanę. — I'll stay after all.,TOP250
+dlatego,that's why; therefore,Conjunction,"Jestem chory, dlatego nie przyszedłem. — I'm ill, that's why I didn't come.",TOP250
+lubić,to like,Verb,Lubię czekoladę. — I like chocolate.,TOP250
+znać,to know (a person or thing),Verb,Znasz moją siostrę? — Do you know my sister?,TOP250
+myśleć,to think,Verb,"Myślę, że to prawda. — I think it's true.",TOP250
+powiedzieć,to say; to tell (perfective),Verb,Powiedz mi prawdę. — Tell me the truth.,TOP250
+dać,to give (perfective),Verb,Daj mi chwilę. — Give me a moment.,TOP250
+rozumieć,to understand,Verb,Nie rozumiem. — I don't understand.,TOP250
+pracować,to work,Verb,Pracuję w biurze. — I work in an office.,TOP250
+mieszkać,to live (reside),Verb,Mieszkam w Warszawie. — I live in Warsaw.,TOP250
+jechać,to go (by vehicle); to ride,Verb,Jadę autobusem. — I'm going by bus.,TOP250
+przyjść,"to come (on foot, perfective)",Verb,Przyjdź do mnie jutro. — Come over to my place tomorrow.,TOP250
+zobaczyć,to see (perfective),Verb,Chcę zobaczyć Kraków. — I want to see Kraków.,TOP250
+wziąć,to take (perfective),Verb,Weź parasol. — Take an umbrella.,TOP250
+brać,to take,Verb,Biorę taksówkę. — I'm taking a taxi.,TOP250
+czekać,to wait,Verb,Czekam na autobus. — I'm waiting for the bus.,TOP250
+szukać,to look for; to search,Verb,Szukam kluczy. — I'm looking for my keys.,TOP250
+słyszeć,to hear,Verb,Słyszysz mnie? — Can you hear me?,TOP250
+patrzeć,to look; to watch,Verb,Patrz na mnie. — Look at me.,TOP250
+jeść,to eat,Verb,Jem śniadanie. — I'm eating breakfast.,TOP250
+pić,to drink,Verb,Piję wodę. — I'm drinking water.,TOP250
+spać,to sleep,Verb,Dziecko śpi. — The child is sleeping.,TOP250
+czytać,to read,Verb,Czytam gazetę. — I'm reading a newspaper.,TOP250
+pisać,to write,Verb,Piszę e-mail do szefa. — I'm writing an email to my boss.,TOP250
+uczyć się,to learn; to study,Verb,Uczę się codziennie. — I study every day.,TOP250
+pamiętać,to remember,Verb,Pamiętasz mnie? — Do you remember me?,TOP250
+zapomnieć,to forget (perfective),Verb,Zapomniałem hasła. — I forgot my password.,TOP250
+stać,to stand,Verb,Stoję w kolejce. — I'm standing in a queue.,TOP250
+siedzieć,to sit,Verb,Siedzę w kuchni. — I'm sitting in the kitchen.,TOP250
+wrócić,to return; to come back (perfective),Verb,Wrócę wieczorem. — I'll come back in the evening.,TOP250
+zostać,to stay; to remain; to become (perfective),Verb,Zostań ze mną. — Stay with me.,TOP250
+potrzebować,to need,Verb,Potrzebuję nowego komputera. — I need a new computer.,TOP250
+pomóc,to help (perfective),Verb,Możesz mi pomóc? — Can you help me?,TOP250
+grać,to play,Verb,Gramy w piłkę. — We're playing football.,TOP250
+kupić,to buy (perfective),Verb,Muszę kupić mleko. — I have to buy milk.,TOP250
+płacić,to pay,Verb,Płacę kartą. — I'm paying by card.,TOP250
+zacząć,to begin; to start (perfective),Verb,Film zaczął się o ósmej. — The film started at eight.,TOP250
+skończyć,to finish (perfective),Verb,Skończyłem pracę. — I've finished work.,TOP250
+otworzyć,to open (perfective),Verb,Otwórz okno. — Open the window.,TOP250
+zamknąć,to close; to shut (perfective),Verb,Zamknij drzwi. — Close the door.,TOP250
+dostać,to get; to receive (perfective),Verb,Dostałem prezent. — I got a present.,TOP250
+żyć,to live; to be alive,Verb,On jeszcze żyje. — He's still alive.,TOP250
+umrzeć,to die (perfective),Verb,Jego dziadek umarł w zeszłym roku. — His grandfather died last year.,TOP250
+bać się,to be afraid,Verb,Boję się psów. — I'm afraid of dogs.,TOP250
+wierzyć,to believe,Verb,Wierzę ci. — I believe you.,TOP250
+prosić,to ask (for); to request,Verb,"Proszę o rachunek. — The bill, please.",TOP250
+pytać,to ask (a question),Verb,Pytam o drogę. — I'm asking for directions.,TOP250
+odpowiedzieć,to answer (perfective),Verb,Odpowiedz na pytanie. — Answer the question.,TOP250
+chodzić,to walk; to go (habitually),Verb,Chodzę do pracy pieszo. — I walk to work.,TOP250
+wyjść,to go out; to leave (perfective),Verb,Wyszedł z domu. — He left the house.,TOP250
+wejść,to enter; to come in (perfective),Verb,Proszę wejść. — Please come in.,TOP250
+dzwonić,to call; to ring,Verb,Dzwonię do mamy. — I'm calling mum.,TOP250
+zły,bad; angry,Adjective,To zły pomysł. — That's a bad idea.,TOP250
+stary,old,Adjective,To bardzo stary dom. — It's a very old house.,TOP250
+młody,young,Adjective,On jest młody. — He is young.,TOP250
+ważny,important,Adjective,To ważne spotkanie. — It's an important meeting.,TOP250
+piękny,beautiful,Adjective,Piękny dzień! — Beautiful day!,TOP250
+ładny,pretty; nice,Adjective,Masz ładną sukienkę. — You have a pretty dress.,TOP250
+długi,long,Adjective,To była długa podróż. — It was a long journey.,TOP250
+krótki,short,Adjective,To krótki film. — It's a short film.,TOP250
+wysoki,tall; high,Adjective,Ta góra jest wysoka. — This mountain is high.,TOP250
+niski,short (height); low,Adjective,Mój brat jest niski. — My brother is short.,TOP250
+szczęśliwy,happy,Adjective,Jestem bardzo szczęśliwy. — I'm very happy.,TOP250
+prawdziwy,real; true,Adjective,To prawdziwa historia. — It's a true story.,TOP250
+pierwszy,first,Numeral,To mój pierwszy raz. — It's my first time.,TOP250
+ostatni,last,Adjective,To ostatni autobus. — This is the last bus.,TOP250
+inny,other; different,Adjective,Chcę inny kolor. — I want a different colour.,TOP250
+każdy,every; each; everyone,Pronoun,Każdy dzień jest inny. — Every day is different.,TOP250
+taki,such; so,Pronoun,Jesteś taki miły. — You're so nice.,TOP250
+jaki,what kind of; what,Pronoun,Jaki to film? — What kind of film is it?,TOP250
+ktoś,someone,Pronoun,Ktoś puka do drzwi. — Someone is knocking at the door.,TOP250
+nikt,nobody,Pronoun,Nikt nie wie. — Nobody knows.,TOP250
+gdzieś,somewhere,Adverb,Gdzieś tu są klucze. — The keys are somewhere around here.,TOP250
+nigdzie,nowhere,Adverb,Nigdzie nie idę. — I'm not going anywhere.,TOP250
+często,often,Adverb,Często chodzę do kina. — I often go to the cinema.,TOP250
+czasem,sometimes,Adverb,Czasem gotuję. — Sometimes I cook.,TOP250
+rzadko,rarely,Adverb,Rzadko oglądam telewizję. — I rarely watch TV.,TOP250
+zaraz,in a moment; right away,Adverb,Zaraz wracam. — I'll be right back.,TOP250
+potem,then; later; afterwards,Adverb,"Najpierw jemy, potem idziemy. — First we eat, then we go.",TOP250
+wcześnie,early,Adverb,Wstaję wcześnie. — I get up early.,TOP250
+późno,late,Adverb,Jest już późno. — It's already late.,TOP250
+szybko,quickly; fast,Adverb,Chodź szybko! — Come quickly!,TOP250
+wolno,slowly; (it is) allowed,Adverb,"Mów wolno, proszę. — Speak slowly, please.",TOP250
+razem,together,Adverb,Mieszkamy razem. — We live together.,TOP250
+naprawdę,really; truly,Adverb,Naprawdę? — Really?,TOP250
+oczywiście,of course,Adverb,"Oczywiście, że pomogę. — Of course I'll help.",TOP250
+chyba,probably; I guess,Particle,Chyba masz rację. — I guess you're right.,TOP250
+prawie,almost,Adverb,Prawie skończyłem. — I've almost finished.,TOP250
+nawet,even,Particle,Nawet nie wiem. — I don't even know.,TOP250
+bardziej,more,Adverb,Bardziej lubię herbatę. — I like tea more.,TOP250
+najbardziej,the most,Adverb,Najbardziej lubię lato. — I like summer the most.,TOP250
+lepiej,better,Adverb,Czuję się lepiej. — I feel better.,TOP250
+źle,badly; wrong,Adverb,Źle się czuję. — I feel unwell.,TOP250
+dlaczego,why,Adverb,Dlaczego płaczesz? — Why are you crying?,TOP250
+ile,how much; how many,Pronoun,Ile to kosztuje? — How much does it cost?,TOP250
+skąd,where from,Adverb,Skąd jesteś? — Where are you from?,TOP250
+dokąd,where to,Adverb,Dokąd idziesz? — Where are you going?,TOP250
+tutaj,here,Adverb,Poczekaj tutaj. — Wait here.,TOP250
+blisko,near; close,Adverb,Sklep jest blisko. — The shop is close by.,TOP250
+daleko,far,Adverb,Lotnisko jest daleko. — The airport is far away.,TOP250
+dzisiaj,today,Adverb,Dzisiaj jest ciepło. — It's warm today.,TOP250
+rano,in the morning,Adverb,Rano piję kawę. — In the morning I drink coffee.,TOP250
+wieczorem,in the evening,Adverb,Wieczorem czytam. — In the evening I read.,TOP250
+rodzina,family,Noun,Mam dużą rodzinę. — I have a big family.,TOP250
+matka,mother,Noun,Moja matka jest nauczycielką. — My mother is a teacher.,TOP250
+ojciec,father,Noun,Mój ojciec pracuje w szpitalu. — My father works at a hospital.,TOP250
+mama,mum; mom,Noun,Mama gotuje obiad. — Mum is cooking lunch.,TOP250
+tata,dad,Noun,Tata czyta gazetę. — Dad is reading the newspaper.,TOP250
+brat,brother,Noun,Mój brat ma dziesięć lat. — My brother is ten years old.,TOP250
+siostra,sister,Noun,Moja siostra mieszka w Londynie. — My sister lives in London.,TOP250
+syn,son,Noun,Ich syn studiuje. — Their son is at university.,TOP250
+córka,daughter,Noun,Mam jedną córkę. — I have one daughter.,TOP250
+mąż,husband,Noun,Mój mąż pracuje w domu. — My husband works from home.,TOP250
+żona,wife,Noun,"To moja żona, Ewa. — This is my wife, Ewa.",TOP250
+przyjaciel,friend,Noun,On jest moim najlepszym przyjacielem. — He's my best friend.,TOP250
+kolega,friend; colleague,Noun,To mój kolega z pracy. — This is my colleague from work.,TOP250
+chłopak,boy; boyfriend,Noun,Ten chłopak jest miły. — That boy is nice.,TOP250
+dziewczyna,girl; girlfriend,Noun,Moja dziewczyna ma na imię Ola. — My girlfriend's name is Ola.,TOP250
+ludzie,people,Noun,Ludzie tu są mili. — People here are nice.,TOP250
+życie,life,Noun,Życie jest piękne. — Life is beautiful.,TOP250
+świat,world,Noun,Chcę zobaczyć świat. — I want to see the world.,TOP250
+miasto,city; town,Noun,Kraków to piękne miasto. — Kraków is a beautiful city.,TOP250
+kraj,country,Noun,Polska to duży kraj. — Poland is a big country.,TOP250
+ulica,street,Noun,Mieszkam na tej ulicy. — I live on this street.,TOP250
+droga,road; way,Noun,Znasz drogę? — Do you know the way?,TOP250
+sprawa,matter; issue; case,Noun,To ważna sprawa. — It's an important matter.,TOP250
+rzecz,thing,Noun,Mam dużo rzeczy. — I have a lot of things.,TOP250
+pieniądze,money,Noun,Nie mam pieniędzy. — I don't have any money.,TOP250
+problem,problem,Noun,Nie ma problemu. — No problem.,TOP250
+pytanie,question,Noun,Mam pytanie. — I have a question.,TOP250
+odpowiedź,answer,Noun,To dobra odpowiedź. — That's a good answer.,TOP250
+prawda,truth,Noun,Mów prawdę. — Tell the truth.,TOP250
+słowo,word,Noun,Nie znam tego słowa. — I don't know this word.,TOP250
+imię,first name,Noun,Jak masz na imię? — What's your name?,TOP250
+raz,time (occurrence); once,Noun,"Jeszcze raz, proszę. — Once more, please.",TOP250
+chwila,moment,Noun,Poczekaj chwilę. — Wait a moment.,TOP250
+godzina,hour; o'clock,Noun,Która jest godzina? — What time is it?,TOP250
+minuta,minute,Noun,Będę za pięć minut. — I'll be there in five minutes.,TOP250
+tydzień,week,Noun,Do zobaczenia za tydzień. — See you in a week.,TOP250
+miesiąc,month,Noun,Byłem tam miesiąc. — I was there for a month.,TOP250
+noc,night,Noun,Pracuję w nocy. — I work at night.,TOP500
+ręka,hand; arm,Noun,Umyj ręce. — Wash your hands.,TOP500
+głowa,head,Noun,Boli mnie głowa. — I have a headache.,TOP500
+oko,eye,Noun,Ona ma niebieskie oczy. — She has blue eyes.,TOP500
+serce,heart,Noun,Mam złamane serce. — I have a broken heart.,TOP500
+woda,water,Noun,"Poproszę wodę. — Water, please.",TOP500
+jedzenie,food,Noun,Jedzenie jest na stole. — The food is on the table.,TOP500
+samochód,car,Noun,Mój samochód jest czerwony. — My car is red.,TOP500
+szkoła,school,Noun,Dzieci są w szkole. — The children are at school.,TOP500
+pokój,room; peace,Noun,Mój pokój jest mały. — My room is small.,TOP500
+drzwi,door,Noun,Ktoś stoi przy drzwiach. — Someone is standing by the door.,TOP500
+telefon,phone,Noun,Gdzie jest mój telefon? — Where is my phone?,TOP500
+trzy,three,Numeral,Mam trzy siostry. — I have three sisters.,TOP500
+cztery,four,Numeral,Pokój ma cztery okna. — The room has four windows.,TOP500
+pięć,five,Numeral,"Pięć minut, proszę. — Five minutes, please.",TOP500
+sześć,six,Numeral,Mamy sześć jabłek. — We have six apples.,TOP500
+siedem,seven,Numeral,Tydzień ma siedem dni. — A week has seven days.,TOP500
+osiem,eight,Numeral,Pracuję osiem godzin dziennie. — I work eight hours a day.,TOP500
+dziewięć,nine,Numeral,Mam dziewięć lat. — I'm nine years old.,TOP500
+dziesięć,ten,Numeral,Dziesięć osób czeka. — Ten people are waiting.,TOP500
+sto,hundred,Numeral,"Sto lat! — Happy birthday! (lit. ""A hundred years!"")",TOP500
+tysiąc,thousand,Numeral,Tysiąc ludzi przyszło na koncert. — A thousand people came to the concert.,TOP500
+drugi,second; other,Numeral,To mój drugi dom. — It's my second home.,TOP500
+pół,half,Numeral,"Poproszę pół kilo. — Half a kilo, please.",TOP500
+poniedziałek,Monday,Noun,W poniedziałek idę do pracy. — On Monday I go to work.,TOP500
+wtorek,Tuesday,Noun,Spotkajmy się we wtorek. — Let's meet on Tuesday.,TOP500
+środa,Wednesday,Noun,W środę mam egzamin. — I have an exam on Wednesday.,TOP500
+czwartek,Thursday,Noun,W czwartek gram w tenisa. — On Thursday I play tennis.,TOP500
+piątek,Friday,Noun,W piątek idziemy do kina. — On Friday we're going to the cinema.,TOP500
+sobota,Saturday,Noun,W sobotę odpoczywam. — On Saturday I rest.,TOP500
+niedziela,Sunday,Noun,W niedzielę jemy obiad z rodziną. — On Sunday we have lunch with the family.,TOP500
+lato,summer,Noun,Latem jest gorąco. — It's hot in summer.,TOP500
+zima,winter,Noun,Zimą pada śnieg. — It snows in winter.,TOP500
+wiosna,spring,Noun,Wiosna jest piękna. — Spring is beautiful.,TOP500
+jesień,autumn; fall,Noun,Jesienią często pada. — It often rains in autumn.,TOP500
+pogoda,weather,Noun,Jaka jest dziś pogoda? — What's the weather like today?,TOP500
+deszcz,rain,Noun,Pada deszcz. — It's raining.,TOP500
+śnieg,snow,Noun,Dzieci lubią śnieg. — Children like snow.,TOP500
+słońce,sun,Noun,Słońce świeci. — The sun is shining.,TOP500
+zimny,cold,Adjective,Woda jest zimna. — The water is cold.,TOP500
+ciepły,warm,Adjective,To ciepły sweter. — It's a warm sweater.,TOP500
+gorący,hot,Adjective,Herbata jest gorąca. — The tea is hot.,TOP500
+chleb,bread,Noun,Ten chleb jest świeży. — This bread is fresh.,TOP500
+mleko,milk,Noun,Pijesz mleko? — Do you drink milk?,TOP500
+kawa,coffee,Noun,"Poproszę kawę z mlekiem. — A coffee with milk, please.",TOP500
+herbata,tea,Noun,Herbata z cytryną. — Tea with lemon.,TOP500
+piwo,beer,Noun,"Dwa piwa, proszę. — Two beers, please.",TOP500
+wino,wine,Noun,Wolę czerwone wino. — I prefer red wine.,TOP500
+mięso,meat,Noun,Nie jem mięsa. — I don't eat meat.,TOP500
+ryba,fish,Noun,Na obiad jest ryba. — There's fish for lunch.,TOP500
+jabłko,apple,Noun,Jabłko jest czerwone. — The apple is red.,TOP500
+ser,cheese,Noun,Lubię ser. — I like cheese.,TOP500
+jajko,egg,Noun,Jem jajko na śniadanie. — I eat an egg for breakfast.,TOP500
+zupa,soup,Noun,Zupa jest gorąca. — The soup is hot.,TOP500
+śniadanie,breakfast,Noun,Śniadanie jest gotowe. — Breakfast is ready.,TOP500
+obiad,lunch; dinner (main midday meal),Noun,Co jest na obiad? — What's for lunch?,TOP500
+kolacja,supper; dinner (evening meal),Noun,Zjemy razem kolację? — Shall we have dinner together?,TOP500
+sklep,shop; store,Noun,Idę do sklepu. — I'm going to the shop.,TOP500
+restauracja,restaurant,Noun,To dobra restauracja. — It's a good restaurant.,TOP500
+kino,cinema,Noun,Idziemy do kina? — Are we going to the cinema?,TOP500
+szpital,hospital,Noun,Ona leży w szpitalu. — She's in hospital.,TOP500
+lekarz,doctor,Noun,Mój brat jest lekarzem. — My brother is a doctor.,TOP500
+nauczyciel,teacher,Noun,Nauczyciel jest miły. — The teacher is nice.,TOP500
+uczeń,pupil; school student,Noun,Ten uczeń jest bardzo zdolny. — This pupil is very talented.,TOP500
+student,student (university),Noun,Jestem studentem. — I'm a student.,TOP500
+książka,book,Noun,Czytam książkę. — I'm reading a book.,TOP500
+list,letter,Noun,Ten list jest od babci. — This letter is from grandma.,TOP500
+gazeta,newspaper,Noun,Kupuję gazetę codziennie. — I buy a newspaper every day.,TOP500
+film,film; movie,Noun,Ten film jest nudny. — This film is boring.,TOP500
+muzyka,music,Noun,Lubię muzykę klasyczną. — I like classical music.,TOP500
+język,language; tongue,Noun,Polski to trudny język. — Polish is a difficult language.,TOP500
+polski,Polish,Adjective,Uczę się języka polskiego. — I'm learning the Polish language.,TOP500
+angielski,English,Adjective,Mówisz po angielsku? — Do you speak English?,TOP500
+Polska,Poland,Noun,Polska jest w Europie. — Poland is in Europe.,TOP500
+pies,dog,Noun,Mój pies jest duży. — My dog is big.,TOP500
+kot,cat,Noun,Kot śpi na kanapie. — The cat is sleeping on the sofa.,TOP500
+okno,window,Noun,Okno jest otwarte. — The window is open.,TOP500
+stół,table,Noun,Siadamy do stołu. — We're sitting down at the table.,TOP500
+krzesło,chair,Noun,To krzesło jest wygodne. — This chair is comfortable.,TOP500
+łóżko,bed,Noun,Idę do łóżka. — I'm going to bed.,TOP500
+kuchnia,kitchen; cuisine,Noun,Kuchnia jest duża. — The kitchen is big.,TOP500
+łazienka,bathroom,Noun,Gdzie jest łazienka? — Where is the bathroom?,TOP500
+mieszkanie,flat; apartment,Noun,Wynajmuję mieszkanie. — I rent a flat.,TOP500
+klucz,key,Noun,Masz klucz do domu? — Do you have the house key?,TOP500
+pociąg,train,Noun,Pociąg się spóźnia. — The train is late.,TOP500
+autobus,bus,Noun,Autobus przyjeżdża o ósmej. — The bus arrives at eight.,TOP500
+samolot,plane,Noun,Lecę samolotem do Gdańska. — I'm flying to Gdańsk.,TOP500
+dworzec,(railway or bus) station,Noun,Dworzec jest niedaleko. — The station isn't far.,TOP500
+lotnisko,airport,Noun,Jedziemy na lotnisko. — We're going to the airport.,TOP500
+bilet,ticket,Noun,"Poproszę jeden bilet. — One ticket, please.",TOP500
+hotel,hotel,Noun,Hotel jest w centrum. — The hotel is in the centre.,TOP500
+centrum,centre; downtown,Noun,Mieszkam w centrum. — I live in the centre.,TOP500
+cena,price,Noun,Jaka jest cena? — What's the price?,TOP500
+złoty,zloty (Polish currency); golden,Noun,To kosztuje pięć złotych. — It costs five zlotys.,TOP500
+kosztować,to cost,Verb,Ile kosztuje bilet? — How much is the ticket?,TOP500
+sprzedawać,to sell,Verb,Sprzedaję stary rower. — I'm selling my old bike.,TOP500
+rower,bike; bicycle,Noun,Jeżdżę na rowerze. — I ride a bike.,TOP500
+jeździć,to ride; to travel (habitually),Verb,Często jeździmy nad jezioro. — We often go to the lake.,TOP500
+lecieć,to fly,Verb,Lecimy do Paryża. — We're flying to Paris.,TOP500
+biegać,to run; to jog,Verb,Biegam rano. — I run in the mornings.,TOP500
+tańczyć,to dance,Verb,Lubisz tańczyć? — Do you like dancing?,TOP500
+śpiewać,to sing,Verb,Ona pięknie śpiewa. — She sings beautifully.,TOP500
+gotować,to cook,Verb,Tata dobrze gotuje. — Dad cooks well.,TOP500
+oglądać,to watch,Verb,Oglądam film. — I'm watching a film.,TOP500
+słuchać,to listen,Verb,Słucham muzyki. — I'm listening to music.,TOP500
+uczyć,to teach,Verb,Uczę matematyki. — I teach maths.,TOP500
+studiować,to study (at university),Verb,Studiuję medycynę. — I study medicine.,TOP500
+podobać się,"to appeal to (used for ""to like"")",Verb,Podoba mi się ten film. — I like this film.,TOP500
+czuć się,to feel,Verb,Jak się czujesz? — How do you feel?,TOP500
+nazywać się,to be called,Verb,Nazywam się Anna Nowak. — My name is Anna Nowak.,TOP500
+wstawać,to get up,Verb,Wstaję o siódmej. — I get up at seven.,TOP500
+kłaść się,to lie down; to go to bed,Verb,Kładę się spać o jedenastej. — I go to bed at eleven.,TOP500
+myć,to wash,Verb,Myję naczynia. — I'm washing the dishes.,TOP500
+ubierać się,to get dressed,Verb,Ubieram się szybko. — I get dressed quickly.,TOP500
+pokazać,to show (perfective),Verb,Pokaż mi zdjęcia. — Show me the photos.,TOP500
+zdjęcie,photo; picture,Noun,To ładne zdjęcie. — That's a nice photo.,TOP500
+spotkać,to meet (perfective),Verb,Spotkałem go w sklepie. — I met him in the shop.,TOP500
+spotkanie,meeting,Noun,Mam spotkanie o drugiej. — I have a meeting at two.,TOP500
+zaczynać,to begin; to start,Verb,Zaczynamy lekcję. — We're starting the lesson.,TOP500
+lekcja,lesson,Noun,Lekcja trwa godzinę. — The lesson lasts an hour.,TOP500
+trwać,to last,Verb,Film trwa dwie godziny. — The film lasts two hours.,TOP500
+zmienić,to change (perfective),Verb,Chcę zmienić pracę. — I want to change jobs.,TOP500
+próbować,to try,Verb,Próbuję zrozumieć. — I'm trying to understand.,TOP500
+udać się,to succeed; to work out (perfective),Verb,Udało się! — It worked!,TOP500
+wygrać,to win (perfective),Verb,Nasza drużyna wygrała. — Our team won.,TOP500
+przegrać,to lose (a game) (perfective),Verb,Przegraliśmy mecz. — We lost the match.,TOP500
+zgubić,to lose (an object) (perfective),Verb,Zgubiłem portfel. — I lost my wallet.,TOP500
+znaleźć,to find (perfective),Verb,Znalazłem pracę. — I found a job.,TOP500
+kupować,to buy,Verb,Kupuję owoce na targu. — I buy fruit at the market.,TOP500
+owoc,fruit,Noun,Jem dużo owoców. — I eat a lot of fruit.,TOP500
+warzywo,vegetable,Noun,Warzywa są zdrowe. — Vegetables are healthy.,TOP500
+zdrowy,healthy,Adjective,Jestem zdrowy. — I'm healthy.,TOP500
+chory,sick; ill,Adjective,Jestem chory. — I'm ill.,TOP500
+zmęczony,tired,Adjective,Jestem bardzo zmęczony. — I'm very tired.,TOP500
+głodny,hungry,Adjective,Jestem głodny. — I'm hungry.,TOP500
+smaczny,tasty,Adjective,Ta zupa jest bardzo smaczna. — This soup is very tasty.,TOP500
+miły,nice; kind,Adjective,Miło cię poznać. — Nice to meet you.,TOP500
+ciekawy,interesting; curious,Adjective,To ciekawa książka. — It's an interesting book.,TOP500
+trudny,difficult; hard,Adjective,Egzamin był trudny. — The exam was difficult.,TOP500
+łatwy,easy,Adjective,To jest łatwe. — It's easy.,TOP500
+drogi,expensive; dear,Adjective,Ten hotel jest drogi. — This hotel is expensive.,TOP500
+tani,cheap,Adjective,To jest tani sklep. — It's a cheap shop.,TOP500
+wolny,free; vacant; slow,Adjective,Czy to miejsce jest wolne? — Is this seat free?,TOP500
+miejsce,place; seat; space,Noun,To moje ulubione miejsce. — It's my favourite place.,TOP500
+gotowy,ready,Adjective,Jesteś gotowy? — Are you ready?,TOP500
+pewny,sure; certain,Adjective,Jesteś pewny? — Are you sure?,TOP500
+cichy,quiet,Adjective,To cicha ulica. — It's a quiet street.,TOP500
+głośny,loud; noisy,Adjective,Muzyka jest za głośna. — The music is too loud.,TOP500
+czysty,clean,Adjective,Pokój jest czysty. — The room is clean.,TOP500
+brudny,dirty,Adjective,Moje buty są brudne. — My shoes are dirty.,TOP500
+biały,white,Adjective,Mam biały samochód. — I have a white car.,TOP500
+czarny,black,Adjective,Piję czarną kawę. — I drink black coffee.,TOP500
+czerwony,red,Adjective,Lubię czerwone róże. — I like red roses.,TOP500
+niebieski,blue,Adjective,Niebo jest niebieskie. — The sky is blue.,TOP500
+zielony,green,Adjective,Trawa jest zielona. — The grass is green.,TOP500
+żółty,yellow,Adjective,Banan jest żółty. — A banana is yellow.,TOP500
+kolor,colour,Noun,Jaki kolor lubisz? — What colour do you like?,TOP500
+ubranie,clothes; clothing,Noun,Kupiłam nowe ubrania. — I bought new clothes.,TOP500
+but,shoe,Noun,Te buty są wygodne. — These shoes are comfortable.,TOP500
+koszula,shirt,Noun,Ta koszula jest biała. — This shirt is white.,TOP500
+noga,leg; foot,Noun,Złamałem nogę. — I broke my leg.,TOP500
+ząb,tooth,Noun,Boli mnie ząb. — I have a toothache.,TOP500
+włosy,hair,Noun,Ona ma długie włosy. — She has long hair.,TOP500
+twarz,face,Noun,Ma ładną twarz. — She has a pretty face.,TOP500
+zdrowie,health,Noun,Na zdrowie! — Cheers! / Bless you!,TOP500
+ból,pain,Noun,Ból minął. — The pain is gone.,TOP500
+lek,medicine; drug,Noun,Biorę lek na kaszel. — I'm taking cough medicine.,TOP500
+apteka,pharmacy,Noun,Apteka jest zamknięta. — The pharmacy is closed.,TOP500
+policja,police,Noun,Zadzwoń na policję! — Call the police!,TOP500
+pomoc,help,Noun,Potrzebujesz pomocy? — Do you need help?,TOP500
+komputer,computer,Noun,Mój komputer nie działa. — My computer isn't working.,TOP500
+działać,to work; to function,Verb,Winda nie działa. — The lift isn't working.,TOP500
+internet,internet,Noun,Szukam informacji w internecie. — I'm looking for information online.,TOP500
+wiadomość,message; news,Noun,Wyślij mi wiadomość. — Send me a message.,TOP500
+wysłać,to send (perfective),Verb,Wysłałem paczkę. — I sent a parcel.,TOP500
+firma,company; firm,Noun,Pracuję w dużej firmie. — I work in a large company.,TOP500
+szef,boss,Noun,Mój szef jest wymagający. — My boss is demanding.,TOP500
+biuro,office,Noun,Biuro jest na trzecim piętrze. — The office is on the third floor.,TOP500
+bank,bank,Noun,Muszę iść do banku. — I have to go to the bank.,TOP500
+historia,history; story,Noun,Lubię historię Polski. — I like Polish history.,TOP500
+pomysł,idea,Noun,Mam pomysł! — I have an idea!,TOP500
+powód,reason,Noun,Nie ma powodu do obaw. — There's no reason to worry.,TOP500
+sposób,way; manner,Noun,To dobry sposób. — It's a good way.,TOP500
+koniec,end,Noun,To koniec filmu. — That's the end of the film.,TOP500
+początek,beginning,Noun,Na początku było trudno. — In the beginning it was hard.,TOP500
+część,part,Noun,To część planu. — It's part of the plan.,TOP500
+plan,plan,Noun,Masz plan na weekend? — Do you have plans for the weekend?,TOP500
+weekend,weekend,Noun,Miłego weekendu! — Have a nice weekend!,TOP500
+urlop,holiday; leave (from work),Noun,Jestem na urlopie. — I'm on holiday.,TOP500
+wakacje,holidays; vacation,Noun,Jedziemy na wakacje nad morze. — We're going on holiday to the seaside.,TOP500
+morze,sea,Noun,Morze jest spokojne. — The sea is calm.,TOP500
+góra,mountain; top,Noun,Jedziemy w góry. — We're going to the mountains.,TOP500
+las,forest; woods,Noun,Spacerujemy po lesie. — We're walking in the forest.,TOP500
+rzeka,river,Noun,Wisła to najdłuższa rzeka w Polsce. — The Vistula is the longest river in Poland.,TOP500
+park,park,Noun,Dzieci bawią się w parku. — The children are playing in the park.,TOP500
+drzewo,tree,Noun,To drzewo jest bardzo stare. — This tree is very old.,TOP500
+kwiat,flower,Noun,Kupiłem jej kwiaty. — I bought her flowers.,TOP500
+niebo,sky,Noun,Niebo jest dziś szare. — The sky is grey today.,TOP500
+ziemia,earth; ground; land,Noun,Ziemia jest okrągła. — The Earth is round.,TOP500
+powietrze,air,Noun,Świeże powietrze jest zdrowe. — Fresh air is healthy.,TOP500
+zwierzę,animal,Noun,Lubisz zwierzęta? — Do you like animals?,TOP500
+ptak,bird,Noun,Ptak śpiewa na drzewie. — A bird is singing in the tree.,TOP500
+dziadek,grandfather,Noun,Mój dziadek ma osiemdziesiąt lat. — My grandfather is eighty.,TOP500
+babcia,grandmother,Noun,Babcia piecze ciasto. — Grandma is baking a cake.,TOP500
+ciasto,cake; dough,Noun,To ciasto jest pyszne. — This cake is delicious.,TOP500
+pyszny,delicious,Adjective,Obiad był pyszny. — Lunch was delicious.,TOP500
+urodziny,birthday,Noun,Wszystkiego najlepszego z okazji urodzin! — Happy birthday!,TOP500
+prezent,present; gift,Noun,To prezent dla mamy. — It's a present for mum.,TOP500
+święto,holiday; festival,Noun,Boże Narodzenie to ważne święto. — Christmas is an important holiday.,TOP500
+chłopiec,boy,Noun,Chłopiec gra w piłkę. — The boy is playing football.,TOP500
+osoba,person,Noun,Ile osób przyjdzie? — How many people are coming?,TOP500
+klasa,class; classroom,Noun,W naszej klasie jest dwudziestu uczniów. — There are twenty pupils in our class.,TOP500
+egzamin,exam,Noun,Zdałem egzamin! — I passed the exam!,TOP500
+uniwersytet,university,Noun,Studiuję na uniwersytecie. — I study at university.,TOP500
+nauka,science; learning,Noun,Nauka języka wymaga czasu. — Learning a language takes time.,TOP500
+pamięć,memory,Noun,Mam słabą pamięć. — I have a bad memory.,TOP500
+dziwny,strange; weird,Adjective,Słyszę dziwny dźwięk. — I can hear a strange sound.,TOP500
+miłość,love,Noun,Miłość jest ślepa. — Love is blind.,TOP500
+strach,fear,Noun,Strach ma wielkie oczy. — Fear has big eyes (things seem scarier than they are).,TOP500
+smutny,sad,Adjective,Dlaczego jesteś smutny? — Why are you sad?,TOP500
+zadowolony,pleased; satisfied,Adjective,Jestem zadowolony z pracy. — I'm pleased with my work.,TOP500
+wesoły,cheerful; merry,Adjective,Wesołych Świąt! — Merry Christmas!,TOP500
+ulubiony,favourite,Adjective,Jaki jest twój ulubiony film? — What's your favourite film?,TOP500
+najlepszy,best,Adjective,To najlepszy dzień w moim życiu. — It's the best day of my life.,TOP500
+lepszy,better,Adjective,Ten jest lepszy. — This one is better.,TOP500
+wielki,great; huge,Adjective,To wielki sukces. — It's a huge success.,TOP500
+otwarty,open,Adjective,Sklep jest otwarty do dziesiątej. — The shop is open until ten.,TOP500
+zamknięty,closed,Adjective,Muzeum jest dziś zamknięte. — The museum is closed today.,TOP500
+lewy,left,Adjective,Skręć w lewo. — Turn left.,TOP500
+prawy,right; honest,Adjective,Skręć w prawo. — Turn right.,TOP500
+prosto,straight (ahead); simply,Adverb,Idź prosto. — Go straight ahead.,TOP500
+obok,next to; beside,Preposition,Bank jest obok poczty. — The bank is next to the post office.,TOP500
+przed,in front of; before,Preposition,Czekam przed kinem. — I'm waiting in front of the cinema.,TOP500
+między,between,Preposition,Siedzę między Anią a Tomkiem. — I'm sitting between Ania and Tomek.,TOP500
+pod,under; below,Preposition,Kot jest pod stołem. — The cat is under the table.,TOP500
+nad,"above; over; by (the sea, a lake)",Preposition,Lampa wisi nad stołem. — The lamp hangs above the table.,TOP500
+bez,without,Preposition,"Kawa bez cukru, proszę. — Coffee without sugar, please.",TOP500
+u,at (someone's place),Preposition,Jestem u babci. — I'm at grandma's.,TOP500
+przy,by; near; at,Preposition,Siedzę przy oknie. — I'm sitting by the window.,TOP500
+około,about; around (approximately),Preposition,Będę około piątej. — I'll be there around five.,TOP500
+albo,or,Conjunction,Kawa albo herbata? — Coffee or tea?,TOP500
+lub,or,Conjunction,Możesz zapłacić gotówką lub kartą. — You can pay in cash or by card.,TOP500
+ani,nor; neither,Conjunction,"Nie piję ani kawy, ani herbaty. — I drink neither coffee nor tea.",TOP500
+gdy,when; while,Conjunction,"Gdy byłem dzieckiem, mieszkałem na wsi. — When I was a child, I lived in the countryside.",TOP500
+chociaż,although; at least,Conjunction,"Chociaż pada, idę na spacer. — Although it's raining, I'm going for a walk.",TOP500
+dopiero,only (just); not until,Particle,Dopiero wstałem. — I've only just got up.,TOP500
+właśnie,just; exactly,Particle,Właśnie o tym mówię. — That's exactly what I'm talking about.,TOP500
+dobranoc,good night,Interjection,"Dobranoc, śpij dobrze. — Good night, sleep well.",TOP500
+dzień dobry,good morning; good afternoon; hello,Phrase,"Dzień dobry, jak się pan ma? — Good morning, how are you, sir?",TOP500
+do widzenia,goodbye,Phrase,Do widzenia i dziękuję! — Goodbye and thank you!,TOP500

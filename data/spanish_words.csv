@@ -1,0 +1,501 @@
+foreign_word,translation,part_of_speech,example_sentence,level
+de,of; from,Preposition,Soy de México. — I'm from Mexico.,TOP100
+el,the (masc.),Article,El libro es nuevo. — The book is new.,TOP100
+la,the (fem.); her; it,Article,La casa es grande. — The house is big.,TOP100
+que,that; which; than,Conjunction,Creo que tienes razón. — I think that you're right.,TOP100
+y,and,Conjunction,Café y leche. — Coffee and milk.,TOP100
+a,to; at,Preposition,Voy a Madrid. — I'm going to Madrid.,TOP100
+en,in; on; at,Preposition,Vivo en España. — I live in Spain.,TOP100
+un,a; an (masc.),Article,Tengo un perro. — I have a dog.,TOP100
+ser,to be (permanent),Verb,Soy estudiante. — I'm a student.,TOP100
+se,oneself; himself; herself,Pronoun,Se llama Ana. — Her name is Ana.,TOP100
+no,no; not,Adverb,No sé. — I don't know.,TOP100
+haber,to have (auxiliary); there is,Verb,Hay un problema. — There is a problem.,TOP100
+por,for; by; through,Preposition,Gracias por todo. — Thanks for everything.,TOP100
+con,with,Preposition,"Café con leche, por favor. — Coffee with milk, please.",TOP100
+su,his; her; their; your (formal),Determiner,Su casa es bonita. — Her house is pretty.,TOP100
+para,for; in order to,Preposition,Esto es para ti. — This is for you.,TOP100
+como,like; as,Conjunction,Habla como su padre. — He talks like his father.,TOP100
+estar,"to be (temporary, location)",Verb,Estoy en casa. — I'm at home.,TOP100
+tener,to have,Verb,Tengo dos hermanos. — I have two brothers.,TOP100
+le,him; her; you (indirect object),Pronoun,Le doy el libro. — I give him the book.,TOP100
+lo,it; him,Pronoun,No lo sé. — I don't know it.,TOP100
+todo,all; everything,Determiner,Todo está bien. — Everything is fine.,TOP100
+pero,but,Conjunction,"Es caro, pero bueno. — It's expensive, but good.",TOP100
+más,more,Adverb,Quiero más agua. — I want more water.,TOP100
+hacer,to do; to make,Verb,¿Qué haces? — What are you doing?,TOP100
+o,or,Conjunction,¿Té o café? — Tea or coffee?,TOP100
+poder,can; to be able to,Verb,¿Puedo entrar? — Can I come in?,TOP100
+decir,to say; to tell,Verb,¿Qué dices? — What are you saying?,TOP100
+este,this (masc.),Determiner,Este coche es mío. — This car is mine.,TOP100
+ir,to go,Verb,Vamos al cine. — Let's go to the cinema.,TOP100
+otro,other; another,Determiner,Quiero otro café. — I want another coffee.,TOP100
+ese,that (masc.),Determiner,Ese hombre es mi tío. — That man is my uncle.,TOP100
+si,if,Conjunction,"Si quieres, vamos. — If you want, let's go.",TOP100
+me,me; myself,Pronoun,Me gusta el chocolate. — I like chocolate.,TOP100
+ya,already; now,Adverb,Ya lo sé. — I already know.,TOP100
+ver,to see; to watch,Verb,¿Ves la montaña? — Do you see the mountain?,TOP100
+porque,because,Conjunction,No salgo porque llueve. — I'm not going out because it's raining.,TOP100
+dar,to give,Verb,Dame la mano. — Give me your hand.,TOP100
+cuando,when,Conjunction,"Cuando llego, como. — When I arrive, I eat.",TOP100
+él,he; him,Pronoun,Él es mi hermano. — He is my brother.,TOP100
+muy,very,Adverb,Está muy bien. — It's very good.,TOP100
+sin,without,Preposition,Café sin azúcar. — Coffee without sugar.,TOP100
+vez,time; occasion,Noun,"Otra vez, por favor. — Once more, please.",TOP100
+mucho,a lot; much; many,Determiner,Muchas gracias. — Thank you very much.,TOP100
+saber,to know (facts),Verb,No sé dónde está. — I don't know where it is.,TOP100
+qué,what,Pronoun,¿Qué es esto? — What is this?,TOP100
+sobre,on; about,Preposition,El libro está sobre la mesa. — The book is on the table.,TOP100
+mi,my,Determiner,Mi madre es profesora. — My mother is a teacher.,TOP100
+alguno,some; any,Determiner,¿Tienes alguna pregunta? — Do you have any questions?,TOP100
+mismo,same; self,Adjective,Tenemos el mismo coche. — We have the same car.,TOP100
+yo,I,Pronoun,Yo soy Pablo. — I'm Pablo.,TOP100
+también,also; too,Adverb,Yo también. — Me too.,TOP100
+hasta,until; up to,Preposition,¡Hasta mañana! — See you tomorrow!,TOP100
+año,year,Noun,Tengo veinte años. — I'm twenty years old.,TOP100
+dos,two,Numeral,"Dos cervezas, por favor. — Two beers, please.",TOP100
+querer,to want; to love,Verb,Te quiero. — I love you.,TOP100
+entre,between; among,Preposition,Entre tú y yo. — Between you and me.,TOP100
+así,like this; so,Adverb,Hazlo así. — Do it like this.,TOP100
+primero,first,Adjective,Es mi primer día. — It's my first day.,TOP100
+desde,since; from,Preposition,Vivo aquí desde 2010. — I've lived here since 2010.,TOP100
+grande,big; great,Adjective,Es una ciudad grande. — It's a big city.,TOP100
+eso,that (neuter),Pronoun,¿Qué es eso? — What's that?,TOP100
+ni,nor; not even,Conjunction,Ni sí ni no. — Neither yes nor no.,TOP100
+nos,us; ourselves,Pronoun,Nos vemos mañana. — See you tomorrow.,TOP100
+llegar,to arrive,Verb,Llego a las ocho. — I arrive at eight.,TOP100
+pasar,to pass; to happen; to spend,Verb,¿Qué pasa? — What's happening?,TOP100
+tiempo,time; weather,Noun,No tengo tiempo. — I don't have time.,TOP100
+ella,she; her,Pronoun,Ella es médica. — She is a doctor.,TOP100
+sí,yes,Adverb,"Sí, claro. — Yes, of course.",TOP100
+día,day,Noun,¡Buenos días! — Good morning!,TOP100
+uno,one,Numeral,Solo tengo uno. — I only have one.,TOP100
+bien,well; fine,Adverb,"Estoy bien, gracias. — I'm fine, thanks.",TOP100
+poco,little; few,Determiner,Hablo un poco de español. — I speak a little Spanish.,TOP100
+deber,must; to owe,Verb,Debes estudiar. — You must study.,TOP100
+entonces,then; so,Adverb,"Entonces, ¿vienes? — So, are you coming?",TOP100
+poner,to put,Verb,Pon el libro aquí. — Put the book here.,TOP100
+cosa,thing,Noun,Tengo muchas cosas. — I have many things.,TOP100
+tanto,so much; as much,Adverb,Te quiero tanto. — I love you so much.,TOP100
+hombre,man,Noun,Ese hombre es alto. — That man is tall.,TOP100
+parecer,to seem,Verb,Parece fácil. — It seems easy.,TOP100
+nuestro,our,Determiner,Nuestra casa es pequeña. — Our house is small.,TOP100
+tan,so; as,Adverb,Es tan bonito. — It's so pretty.,TOP100
+donde,where (relative),Adverb,La casa donde vivo. — The house where I live.,TOP100
+ahora,now,Adverb,Ahora no puedo. — I can't now.,TOP100
+parte,part,Noun,Es parte del plan. — It's part of the plan.,TOP100
+después,after; later,Adverb,Te llamo después. — I'll call you later.,TOP100
+vida,life,Noun,¡Así es la vida! — That's life!,TOP100
+quedar,to stay; to remain; to meet up,Verb,¿Quedamos a las cinco? — Shall we meet at five?,TOP100
+siempre,always,Adverb,Siempre llega tarde. — He always arrives late.,TOP100
+creer,to believe; to think,Verb,Creo que sí. — I think so.,TOP100
+hablar,to speak; to talk,Verb,¿Hablas inglés? — Do you speak English?,TOP100
+llevar,to carry; to wear; to take,Verb,Llevo una chaqueta. — I'm wearing a jacket.,TOP100
+dejar,to leave; to let,Verb,Déjame en paz. — Leave me alone.,TOP100
+nada,nothing,Pronoun,No pasa nada. — It's no problem.,TOP100
+cada,each; every,Determiner,Cada día corro. — I run every day.,TOP100
+seguir,to follow; to continue,Verb,Sigue recto. — Go straight on.,TOP100
+menos,less; fewer,Adverb,Cuesta menos. — It costs less.,TOP100
+nuevo,new,Adjective,Tengo un móvil nuevo. — I have a new phone.,TOP100
+encontrar,to find,Verb,No encuentro mis llaves. — I can't find my keys.,TOP100
+algo,something,Pronoun,¿Quieres algo? — Do you want something?,TOP100
+solo,only; alone,Adverb,Solo quiero dormir. — I only want to sleep.,TOP250
+llamar,to call,Verb,Te llamo mañana. — I'll call you tomorrow.,TOP250
+venir,to come,Verb,¿Vienes conmigo? — Are you coming with me?,TOP250
+pensar,to think,Verb,Pienso en ti. — I think about you.,TOP250
+salir,to go out; to leave,Verb,Salgo a las seis. — I leave at six.,TOP250
+volver,to return; to come back,Verb,Vuelvo enseguida. — I'll be right back.,TOP250
+tomar,to take; to drink,Verb,¿Qué vas a tomar? — What are you having?,TOP250
+conocer,"to know (people, places)",Verb,¿Conoces a María? — Do you know María?,TOP250
+vivir,to live,Verb,Vivo en Sevilla. — I live in Seville.,TOP250
+sentir,to feel,Verb,Lo siento mucho. — I'm very sorry.,TOP250
+tratar,to try; to treat,Verb,Trato de entender. — I'm trying to understand.,TOP250
+mirar,to look at; to watch,Verb,¡Mira eso! — Look at that!,TOP250
+contar,to count; to tell,Verb,Cuéntame una historia. — Tell me a story.,TOP250
+empezar,to begin; to start,Verb,La clase empieza a las nueve. — Class starts at nine.,TOP250
+esperar,to wait; to hope,Verb,Espera un momento. — Wait a moment.,TOP250
+buscar,to look for,Verb,Busco trabajo. — I'm looking for work.,TOP250
+existir,to exist,Verb,Los fantasmas no existen. — Ghosts don't exist.,TOP250
+entrar,to enter; to go in,Verb,"Entra, por favor. — Come in, please.",TOP250
+trabajar,to work,Verb,Trabajo en un banco. — I work in a bank.,TOP250
+escribir,to write,Verb,Escribo una carta. — I'm writing a letter.,TOP250
+perder,to lose; to miss,Verb,Perdí el tren. — I missed the train.,TOP250
+producir,to produce,Verb,España produce mucho aceite. — Spain produces a lot of oil.,TOP250
+ocurrir,to happen; to occur,Verb,¿Qué ocurrió? — What happened?,TOP250
+entender,to understand,Verb,No entiendo. — I don't understand.,TOP250
+pedir,to ask for; to order,Verb,Voy a pedir una pizza. — I'm going to order a pizza.,TOP250
+recibir,to receive,Verb,Recibí tu mensaje. — I got your message.,TOP250
+recordar,to remember; to remind,Verb,No recuerdo su nombre. — I don't remember his name.,TOP250
+terminar,to finish; to end,Verb,¿Terminaste? — Did you finish?,TOP250
+permitir,to allow,Verb,No se permite fumar. — Smoking is not allowed.,TOP250
+aparecer,to appear,Verb,Apareció de repente. — He appeared suddenly.,TOP250
+conseguir,to get; to achieve,Verb,Conseguí el trabajo. — I got the job.,TOP250
+comenzar,to begin; to start,Verb,Comenzamos mañana. — We start tomorrow.,TOP250
+servir,to serve; to be useful,Verb,¿Para qué sirve esto? — What is this for?,TOP250
+sacar,to take out; to get,Verb,Saca la basura. — Take out the trash.,TOP250
+necesitar,to need,Verb,Necesito ayuda. — I need help.,TOP250
+mantener,to keep; to maintain,Verb,Mantén la calma. — Keep calm.,TOP250
+resultar,to turn out,Verb,Resultó muy fácil. — It turned out very easy.,TOP250
+leer,to read,Verb,Me gusta leer. — I like to read.,TOP250
+caer,to fall,Verb,"Cuidado, ¡te vas a caer! — Careful, you're going to fall!",TOP250
+cambiar,to change,Verb,Quiero cambiar de trabajo. — I want to change jobs.,TOP250
+presentar,to present; to introduce,Verb,Te presento a mi novia. — Let me introduce my girlfriend.,TOP250
+crear,to create,Verb,Vamos a crear algo nuevo. — Let's create something new.,TOP250
+abrir,to open,Verb,Abre la ventana. — Open the window.,TOP250
+considerar,to consider,Verb,Lo voy a considerar. — I'll consider it.,TOP250
+oír,to hear,Verb,No te oigo. — I can't hear you.,TOP250
+acabar,to finish; to have just,Verb,Acabo de llegar. — I've just arrived.,TOP250
+mujer,woman; wife,Noun,Esta es mi mujer. — This is my wife.,TOP250
+casa,house; home,Noun,Me voy a casa. — I'm going home.,TOP250
+mundo,world,Noun,Quiero viajar por el mundo. — I want to travel the world.,TOP250
+país,country,Noun,¿De qué país eres? — What country are you from?,TOP250
+forma,form; shape; way,Noun,Es una forma de pensar. — It's a way of thinking.,TOP250
+caso,case,Noun,"En ese caso, me quedo. — In that case, I'll stay.",TOP250
+lugar,place,Noun,Es un lugar tranquilo. — It's a quiet place.,TOP250
+persona,person,Noun,Es una buena persona. — She's a good person.,TOP250
+momento,moment,Noun,"Un momento, por favor. — One moment, please.",TOP250
+hora,hour; time,Noun,¿Qué hora es? — What time is it?,TOP250
+trabajo,work; job,Noun,Voy al trabajo. — I'm going to work.,TOP250
+punto,point; dot,Noun,Tienes un buen punto. — You have a good point.,TOP250
+mano,hand,Noun,Lávate las manos. — Wash your hands.,TOP250
+noche,night,Noun,¡Buenas noches! — Good night!,TOP250
+agua,water,Noun,"Un vaso de agua, por favor. — A glass of water, please.",TOP250
+padre,father,Noun,Mi padre es médico. — My father is a doctor.,TOP250
+madre,mother,Noun,Mi madre cocina muy bien. — My mother cooks very well.,TOP250
+hijo,son; child,Noun,Tienen tres hijos. — They have three children.,TOP250
+hija,daughter,Noun,Mi hija tiene cinco años. — My daughter is five.,TOP250
+ciudad,city,Noun,Madrid es una ciudad bonita. — Madrid is a beautiful city.,TOP250
+gente,people,Noun,Hay mucha gente aquí. — There are a lot of people here.,TOP250
+familia,family,Noun,Mi familia es grande. — My family is big.,TOP250
+nombre,name,Noun,¿Cuál es tu nombre? — What's your name?,TOP250
+palabra,word,Noun,No sé esa palabra. — I don't know that word.,TOP250
+problema,problem,Noun,No hay problema. — No problem.,TOP250
+amigo,friend,Noun,Es mi mejor amigo. — He's my best friend.,TOP250
+cabeza,head,Noun,Me duele la cabeza. — I have a headache.,TOP250
+ojo,eye,Noun,Tiene los ojos azules. — She has blue eyes.,TOP250
+semana,week,Noun,Nos vemos la próxima semana. — See you next week.,TOP250
+mes,month,Noun,Vuelvo el mes que viene. — I'm coming back next month.,TOP250
+mañana,tomorrow; morning,Noun,Hasta mañana. — See you tomorrow.,TOP250
+tarde,afternoon; late,Noun,¡Buenas tardes! — Good afternoon!,TOP250
+hoy,today,Adverb,Hoy hace sol. — It's sunny today.,TOP250
+ayer,yesterday,Adverb,Ayer fui al cine. — Yesterday I went to the cinema.,TOP250
+aquí,here,Adverb,Ven aquí. — Come here.,TOP250
+allí,there,Adverb,Mi casa está allí. — My house is over there.,TOP250
+bueno,good,Adjective,Es un buen libro. — It's a good book.,TOP250
+malo,bad,Adjective,Hace mal tiempo. — The weather is bad.,TOP250
+pequeño,small; little,Adjective,Es un pueblo pequeño. — It's a small town.,TOP250
+mejor,better; best,Adjective,Es mejor así. — It's better this way.,TOP250
+peor,worse; worst,Adjective,Hoy estoy peor. — I'm worse today.,TOP250
+último,last,Adjective,Es la última vez. — It's the last time.,TOP250
+largo,long,Adjective,Tiene el pelo largo. — She has long hair.,TOP250
+viejo,old,Adjective,Mi coche es muy viejo. — My car is very old.,TOP250
+joven,young,Adjective,Es muy joven. — He's very young.,TOP250
+alto,tall; high,Adjective,Mi hermano es alto. — My brother is tall.,TOP250
+bajo,short; low,Adjective,Habla en voz baja. — He speaks in a low voice.,TOP250
+siguiente,next; following,Adjective,Al día siguiente llovió. — The next day it rained.,TOP250
+propio,own,Adjective,Tengo mi propia casa. — I have my own house.,TOP250
+cierto,certain; true,Adjective,Es cierto. — It's true.,TOP250
+claro,clear; of course,Adjective,¡Claro que sí! — Of course!,TOP250
+verdad,truth,Noun,Dime la verdad. — Tell me the truth.,TOP250
+fin,end,Noun,¡Buen fin de semana! — Have a good weekend!,TOP250
+lado,side,Noun,Siéntate a mi lado. — Sit next to me.,TOP250
+historia,history; story,Noun,Me gusta la historia. — I like history.,TOP250
+guerra,war,Noun,La guerra terminó en 1939. — The war ended in 1939.,TOP250
+muerte,death,Noun,Fue una muerte triste. — It was a sad death.,TOP250
+cuerpo,body,Noun,Me duele todo el cuerpo. — My whole body hurts.,TOP250
+libro,book,Noun,Estoy leyendo un libro. — I'm reading a book.,TOP250
+puerta,door,Noun,Cierra la puerta. — Close the door.,TOP250
+calle,street,Noun,Vivo en esta calle. — I live on this street.,TOP250
+dinero,money,Noun,No tengo dinero. — I don't have any money.,TOP250
+coche,car,Noun,Mi coche es rojo. — My car is red.,TOP250
+comida,food; meal,Noun,La comida está lista. — The food is ready.,TOP250
+escuela,school,Noun,Los niños van a la escuela. — The children go to school.,TOP250
+tres,three,Numeral,Tengo tres gatos. — I have three cats.,TOP250
+cuatro,four,Numeral,Somos cuatro. — There are four of us.,TOP250
+cinco,five,Numeral,"Cinco minutos, por favor. — Five minutes, please.",TOP250
+seis,six,Numeral,Me levanto a las seis. — I get up at six.,TOP250
+siete,seven,Numeral,La semana tiene siete días. — A week has seven days.,TOP250
+ocho,eight,Numeral,Trabajo ocho horas. — I work eight hours.,TOP250
+nueve,nine,Numeral,Empieza a las nueve. — It starts at nine.,TOP250
+diez,ten,Numeral,Son diez euros. — It's ten euros.,TOP250
+cien,one hundred,Numeral,Cuesta cien euros. — It costs a hundred euros.,TOP250
+mil,thousand,Numeral,Mil gracias. — Thanks a million.,TOP250
+quién,who,Pronoun,¿Quién es? — Who is it?,TOP250
+cómo,how,Adverb,¿Cómo estás? — How are you?,TOP250
+dónde,where,Adverb,¿Dónde está el baño? — Where is the bathroom?,TOP250
+cuándo,when (question),Adverb,¿Cuándo vienes? — When are you coming?,TOP250
+cuánto,how much; how many,Adverb,¿Cuánto cuesta? — How much does it cost?,TOP250
+cuál,which; what,Pronoun,¿Cuál prefieres? — Which one do you prefer?,TOP250
+nunca,never,Adverb,Nunca bebo café. — I never drink coffee.,TOP250
+todavía,still; yet,Adverb,Todavía no he comido. — I haven't eaten yet.,TOP250
+casi,almost,Adverb,Casi termino. — I'm almost done.,TOP250
+antes,before,Adverb,Llámame antes. — Call me beforehand.,TOP250
+mientras,while,Conjunction,Leo mientras como. — I read while I eat.,TOP250
+durante,during,Preposition,Dormí durante la película. — I slept during the film.,TOP250
+contra,against,Preposition,Estoy contra la guerra. — I'm against the war.,TOP250
+hacia,towards,Preposition,Camina hacia el río. — He walks towards the river.,TOP250
+según,according to,Preposition,"Según el médico, estoy bien. — According to the doctor, I'm fine.",TOP250
+tú,you (informal),Pronoun,¿Y tú? — And you?,TOP250
+usted,you (formal),Pronoun,¿Cómo está usted? — How are you?,TOP250
+nosotros,we; us,Pronoun,Nosotros vamos a la playa. — We're going to the beach.,TOP250
+ellos,they; them,Pronoun,Ellos viven en Lima. — They live in Lima.,TOP250
+te,you; yourself (informal object),Pronoun,Te veo luego. — I'll see you later.,TOP250
+aquel,that (over there),Determiner,Aquel edificio es nuevo. — That building over there is new.,TOP250
+tu,your (informal),Determiner,¿Es tu coche? — Is it your car?,TOP250
+cualquier,any,Determiner,Llámame a cualquier hora. — Call me at any time.,TOP250
+demasiado,too; too much,Adverb,Es demasiado caro. — It's too expensive.,TOP250
+bastante,quite; enough,Adverb,Hablas bastante bien. — You speak quite well.,TOP250
+gracias,thank you,Interjection,Muchas gracias. — Thank you very much.,TOP250
+hola,hello; hi,Interjection,"Hola, ¿qué tal? — Hi, how's it going?",TOP250
+adiós,goodbye,Interjection,"Adiós, hasta luego. — Goodbye, see you later.",TOP250
+luego,later; then,Adverb,Hasta luego. — See you later.,TOP250
+comer,to eat,Verb,¿Comemos juntos? — Shall we eat together?,TOP500
+beber,to drink,Verb,Bebo mucha agua. — I drink a lot of water.,TOP500
+dormir,to sleep,Verb,Duermo ocho horas. — I sleep eight hours.,TOP500
+jugar,to play,Verb,Los niños juegan en el parque. — The children play in the park.,TOP500
+correr,to run,Verb,Corro todas las mañanas. — I run every morning.,TOP500
+caminar,to walk,Verb,Vamos a caminar por la playa. — Let's walk along the beach.,TOP500
+viajar,to travel,Verb,Me encanta viajar. — I love to travel.,TOP500
+comprar,to buy,Verb,Quiero comprar pan. — I want to buy bread.,TOP500
+vender,to sell,Verb,Venden fruta en el mercado. — They sell fruit at the market.,TOP500
+pagar,to pay,Verb,¿Puedo pagar con tarjeta? — Can I pay by card?,TOP500
+costar,to cost,Verb,¿Cuánto cuesta esto? — How much does this cost?,TOP500
+ganar,to win; to earn,Verb,Ganamos el partido. — We won the match.,TOP500
+usar,to use,Verb,¿Puedo usar tu teléfono? — Can I use your phone?,TOP500
+ayudar,to help,Verb,¿Te puedo ayudar? — Can I help you?,TOP500
+aprender,to learn,Verb,Estoy aprendiendo español. — I'm learning Spanish.,TOP500
+enseñar,to teach; to show,Verb,Enseño matemáticas. — I teach maths.,TOP500
+estudiar,to study,Verb,Estudio para el examen. — I'm studying for the exam.,TOP500
+preguntar,to ask,Verb,¿Puedo preguntar algo? — Can I ask something?,TOP500
+responder,to answer; to reply,Verb,No me respondió. — He didn't answer me.,TOP500
+contestar,to answer,Verb,Contesta el teléfono. — Answer the phone.,TOP500
+explicar,to explain,Verb,¿Me lo puedes explicar? — Can you explain it to me?,TOP500
+olvidar,to forget,Verb,Olvidé mi paraguas. — I forgot my umbrella.,TOP500
+cerrar,to close,Verb,"Cierra la puerta, por favor. — Close the door, please.",TOP500
+subir,to go up; to rise,Verb,Subimos al quinto piso. — We go up to the fifth floor.,TOP500
+bajar,to go down; to lower,Verb,Baja la música. — Turn down the music.,TOP500
+nacer,to be born,Verb,Nací en Barcelona. — I was born in Barcelona.,TOP500
+morir,to die,Verb,Mi abuelo murió el año pasado. — My grandfather died last year.,TOP500
+gustar,to like (be pleasing),Verb,Me gusta el café. — I like coffee.,TOP500
+amar,to love,Verb,Te amo. — I love you.,TOP500
+odiar,to hate,Verb,Odio el frío. — I hate the cold.,TOP500
+preferir,to prefer,Verb,Prefiero el té. — I prefer tea.,TOP500
+elegir,to choose,Verb,Elige uno. — Choose one.,TOP500
+cocinar,to cook,Verb,Mi padre cocina los domingos. — My father cooks on Sundays.,TOP500
+lavar,to wash,Verb,Lavo los platos. — I wash the dishes.,TOP500
+limpiar,to clean,Verb,Hoy limpio la casa. — Today I'm cleaning the house.,TOP500
+llorar,to cry,Verb,El bebé está llorando. — The baby is crying.,TOP500
+reír,to laugh,Verb,Nos reímos mucho. — We laughed a lot.,TOP500
+cantar,to sing,Verb,Canta muy bien. — She sings very well.,TOP500
+bailar,to dance,Verb,¿Quieres bailar? — Do you want to dance?,TOP500
+nadar,to swim,Verb,Nado en el mar. — I swim in the sea.,TOP500
+volar,to fly,Verb,Los pájaros vuelan. — Birds fly.,TOP500
+conducir,to drive,Verb,No sé conducir. — I can't drive.,TOP500
+preparar,to prepare,Verb,Preparo la cena. — I'm making dinner.,TOP500
+intentar,to try,Verb,Voy a intentarlo. — I'm going to try it.,TOP500
+mostrar,to show,Verb,Muéstrame la foto. — Show me the photo.,TOP500
+sentar,to sit (down),Verb,Siéntate aquí. — Sit here.,TOP500
+levantar,to lift; to get up,Verb,Me levanto temprano. — I get up early.,TOP500
+despertar,to wake up,Verb,Me despierto a las siete. — I wake up at seven.,TOP500
+traer,to bring,Verb,Trae tu guitarra. — Bring your guitar.,TOP500
+enviar,to send,Verb,Te envío un correo. — I'll send you an email.,TOP500
+cortar,to cut,Verb,Corta el pan. — Cut the bread.,TOP500
+romper,to break,Verb,Rompí el vaso. — I broke the glass.,TOP500
+construir,to build,Verb,Construyen una casa nueva. — They're building a new house.,TOP500
+decidir,to decide,Verb,No puedo decidir. — I can't decide.,TOP500
+descubrir,to discover,Verb,Descubrí un restaurante nuevo. — I discovered a new restaurant.,TOP500
+lograr,to achieve; to manage,Verb,Lo logramos. — We did it.,TOP500
+ofrecer,to offer,Verb,Te ofrezco un café. — I'll offer you a coffee.,TOP500
+regresar,to return,Verb,Regreso el lunes. — I'm coming back on Monday.,TOP500
+tocar,to touch; to play (an instrument),Verb,Toco la guitarra. — I play the guitar.,TOP500
+cuidar,to take care of,Verb,Cuida a tu hermano. — Look after your brother.,TOP500
+compartir,to share,Verb,Compartimos un piso. — We share a flat.,TOP500
+invitar,to invite,Verb,Te invito a cenar. — Dinner is on me.,TOP500
+mover,to move,Verb,No te muevas. — Don't move.,TOP500
+descansar,to rest,Verb,Necesito descansar. — I need to rest.,TOP500
+preocupar,to worry,Verb,No te preocupes. — Don't worry.,TOP500
+tierra,earth; land,Noun,La Tierra es redonda. — The Earth is round.,TOP500
+sol,sun,Noun,Hace sol. — It's sunny.,TOP500
+luna,moon,Noun,La luna está llena. — The moon is full.,TOP500
+cielo,sky,Noun,El cielo está azul. — The sky is blue.,TOP500
+mar,sea,Noun,Me encanta el mar. — I love the sea.,TOP500
+río,river,Noun,El río es muy largo. — The river is very long.,TOP500
+montaña,mountain,Noun,Subimos la montaña. — We climbed the mountain.,TOP500
+árbol,tree,Noun,Hay un árbol en el jardín. — There's a tree in the garden.,TOP500
+flor,flower,Noun,Te traigo flores. — I've brought you flowers.,TOP500
+perro,dog,Noun,Mi perro se llama Toby. — My dog is called Toby.,TOP500
+gato,cat,Noun,El gato duerme. — The cat is sleeping.,TOP500
+pájaro,bird,Noun,El pájaro canta. — The bird is singing.,TOP500
+pescado,fish (food),Noun,No como pescado. — I don't eat fish.,TOP500
+carne,meat,Noun,"Soy vegetariano, no como carne. — I'm vegetarian, I don't eat meat.",TOP500
+pan,bread,Noun,Compro pan cada día. — I buy bread every day.,TOP500
+leche,milk,Noun,Un vaso de leche. — A glass of milk.,TOP500
+café,coffee; café,Noun,"Un café, por favor. — A coffee, please.",TOP500
+té,tea,Noun,¿Quieres té? — Do you want tea?,TOP500
+vino,wine,Noun,Una copa de vino tinto. — A glass of red wine.,TOP500
+cerveza,beer,Noun,"Una cerveza fría, por favor. — A cold beer, please.",TOP500
+fruta,fruit,Noun,Como mucha fruta. — I eat a lot of fruit.,TOP500
+manzana,apple,Noun,Una manzana al día. — An apple a day.,TOP500
+huevo,egg,Noun,Quiero dos huevos fritos. — I want two fried eggs.,TOP500
+queso,cheese,Noun,Me encanta el queso. — I love cheese.,TOP500
+azúcar,sugar,Noun,"Sin azúcar, por favor. — No sugar, please.",TOP500
+sal,salt,Noun,¿Me pasas la sal? — Can you pass me the salt?,TOP500
+arroz,rice,Noun,La paella lleva arroz. — Paella has rice in it.,TOP500
+desayuno,breakfast,Noun,El desayuno está listo. — Breakfast is ready.,TOP500
+cena,dinner; supper,Noun,¿Qué hay de cena? — What's for dinner?,TOP500
+mesa,table,Noun,La comida está en la mesa. — The food is on the table.,TOP500
+silla,chair,Noun,Coge una silla. — Grab a chair.,TOP500
+cama,bed,Noun,Me voy a la cama. — I'm going to bed.,TOP500
+ventana,window,Noun,Abre la ventana. — Open the window.,TOP500
+habitación,room; bedroom,Noun,Mi habitación es pequeña. — My room is small.,TOP500
+cocina,kitchen; cooking,Noun,Mamá está en la cocina. — Mom is in the kitchen.,TOP500
+baño,bathroom; bath,Noun,¿Dónde está el baño? — Where's the bathroom?,TOP500
+suelo,floor; ground,Noun,El libro está en el suelo. — The book is on the floor.,TOP500
+tren,train,Noun,El tren sale a las diez. — The train leaves at ten.,TOP500
+avión,plane,Noun,Viajo en avión. — I'm travelling by plane.,TOP500
+autobús,bus,Noun,Espero el autobús. — I'm waiting for the bus.,TOP500
+bicicleta,bicycle,Noun,Voy en bicicleta. — I go by bike.,TOP500
+barco,boat; ship,Noun,Fuimos en barco. — We went by boat.,TOP500
+camino,path; way; road,Noun,Estamos en el camino correcto. — We're on the right path.,TOP500
+viaje,trip; journey,Noun,¡Buen viaje! — Have a good trip!,TOP500
+tienda,shop; store,Noun,La tienda cierra a las ocho. — The shop closes at eight.,TOP500
+mercado,market,Noun,Compro fruta en el mercado. — I buy fruit at the market.,TOP500
+hospital,hospital,Noun,Está en el hospital. — He's in hospital.,TOP500
+médico,doctor,Noun,Tengo que ir al médico. — I have to go to the doctor.,TOP500
+iglesia,church,Noun,La iglesia es muy antigua. — The church is very old.,TOP500
+banco,bank; bench,Noun,Voy al banco. — I'm going to the bank.,TOP500
+oficina,office,Noun,Trabajo en una oficina. — I work in an office.,TOP500
+restaurante,restaurant,Noun,Conozco un buen restaurante. — I know a good restaurant.,TOP500
+hotel,hotel,Noun,El hotel está cerca de la playa. — The hotel is near the beach.,TOP500
+playa,beach,Noun,Vamos a la playa. — Let's go to the beach.,TOP500
+parque,park,Noun,Paseo por el parque. — I walk in the park.,TOP500
+pueblo,village; town; people,Noun,Vivo en un pueblo. — I live in a village.,TOP500
+campo,countryside; field,Noun,Vivimos en el campo. — We live in the countryside.,TOP500
+invierno,winter,Noun,En invierno hace frío. — It's cold in winter.,TOP500
+verano,summer,Noun,En verano vamos a la playa. — In summer we go to the beach.,TOP500
+primavera,spring,Noun,Me encanta la primavera. — I love spring.,TOP500
+otoño,autumn; fall,Noun,En otoño caen las hojas. — In autumn the leaves fall.,TOP500
+ropa,clothes,Noun,Necesito ropa nueva. — I need new clothes.,TOP500
+zapato,shoe,Noun,Estos zapatos son cómodos. — These shoes are comfortable.,TOP500
+camisa,shirt,Noun,Llevo una camisa blanca. — I'm wearing a white shirt.,TOP500
+vestido,dress,Noun,¡Qué vestido tan bonito! — What a pretty dress!,TOP500
+color,colour,Noun,¿Cuál es tu color favorito? — What's your favourite colour?,TOP500
+rojo,red,Adjective,Tengo un coche rojo. — I have a red car.,TOP500
+azul,blue,Adjective,El mar es azul. — The sea is blue.,TOP500
+verde,green,Adjective,Me gustan los ojos verdes. — I like green eyes.,TOP500
+blanco,white,Adjective,La nieve es blanca. — Snow is white.,TOP500
+negro,black,Adjective,Un café negro. — A black coffee.,TOP500
+amarillo,yellow,Adjective,El sol es amarillo. — The sun is yellow.,TOP500
+música,music,Noun,Escucho música. — I listen to music.,TOP500
+película,film; movie,Noun,Vamos a ver una película. — Let's watch a film.,TOP500
+juego,game,Noun,Es un juego divertido. — It's a fun game.,TOP500
+deporte,sport,Noun,¿Haces deporte? — Do you play sports?,TOP500
+fútbol,football; soccer,Noun,Juego al fútbol. — I play football.,TOP500
+idioma,language,Noun,Hablo tres idiomas. — I speak three languages.,TOP500
+pregunta,question,Noun,Tengo una pregunta. — I have a question.,TOP500
+respuesta,answer,Noun,No sé la respuesta. — I don't know the answer.,TOP500
+idea,idea,Noun,¡Buena idea! — Good idea!,TOP500
+razón,reason,Noun,Tienes razón. — You're right.,TOP500
+cara,face,Noun,Lávate la cara. — Wash your face.,TOP500
+boca,mouth,Noun,Abre la boca. — Open your mouth.,TOP500
+pie,foot,Noun,Voy a pie. — I'm going on foot.,TOP500
+brazo,arm,Noun,Me duele el brazo. — My arm hurts.,TOP500
+pierna,leg,Noun,Me rompí la pierna. — I broke my leg.,TOP500
+corazón,heart,Noun,Te quiero con todo mi corazón. — I love you with all my heart.,TOP500
+pelo,hair,Noun,Tiene el pelo rubio. — She has blond hair.,TOP500
+diente,tooth,Noun,Me lavo los dientes. — I brush my teeth.,TOP500
+voz,voice,Noun,Tienes una voz bonita. — You have a lovely voice.,TOP500
+hermano,brother,Noun,Mi hermano vive en Londres. — My brother lives in London.,TOP500
+hermana,sister,Noun,Tengo una hermana mayor. — I have an older sister.,TOP500
+abuelo,grandfather,Noun,Mi abuelo tiene noventa años. — My grandfather is ninety.,TOP500
+abuela,grandmother,Noun,Mi abuela hace tortilla. — My grandmother makes omelette.,TOP500
+esposo,husband,Noun,Mi esposo es profesor. — My husband is a teacher.,TOP500
+esposa,wife,Noun,Te presento a mi esposa. — Let me introduce my wife.,TOP500
+novio,boyfriend; groom,Noun,Tiene novio. — She has a boyfriend.,TOP500
+novia,girlfriend; bride,Noun,Mi novia es de Chile. — My girlfriend is from Chile.,TOP500
+niño,child; boy,Noun,El niño juega fuera. — The boy is playing outside.,TOP500
+niña,girl,Noun,La niña lee un cuento. — The girl is reading a story.,TOP500
+chico,boy; guy,Noun,Es un chico simpático. — He's a nice guy.,TOP500
+chica,girl,Noun,Esa chica es mi prima. — That girl is my cousin.,TOP500
+señor,Mr.; sir; gentleman,Noun,"Buenos días, señor. — Good morning, sir.",TOP500
+señora,Mrs.; madam; lady,Noun,La señora García no está. — Mrs. García isn't in.,TOP500
+profesor,teacher; professor,Noun,El profesor es muy simpático. — The teacher is very nice.,TOP500
+estudiante,student,Noun,Soy estudiante de medicina. — I'm a medical student.,TOP500
+clase,class,Noun,Tengo clase a las diez. — I have class at ten.,TOP500
+examen,exam,Noun,Mañana tengo un examen. — I have an exam tomorrow.,TOP500
+número,number,Noun,¿Cuál es tu número? — What's your number?,TOP500
+teléfono,telephone,Noun,¿Tienes su número de teléfono? — Do you have her phone number?,TOP500
+carta,letter; menu,Noun,"La carta, por favor. — The menu, please.",TOP500
+regalo,gift; present,Noun,Es un regalo para ti. — It's a present for you.,TOP500
+fiesta,party; holiday,Noun,Hay una fiesta esta noche. — There's a party tonight.,TOP500
+cumpleaños,birthday,Noun,¡Feliz cumpleaños! — Happy birthday!,TOP500
+minuto,minute,Noun,Espera un minuto. — Wait a minute.,TOP500
+segundo,second,Noun,Vuelvo en un segundo. — I'll be back in a second.,TOP500
+reloj,clock; watch,Noun,Mi reloj no funciona. — My watch doesn't work.,TOP500
+frío,cold,Noun,Hace mucho frío. — It's very cold.,TOP500
+calor,heat,Noun,Tengo calor. — I'm hot.,TOP500
+lluvia,rain,Noun,Me gusta la lluvia. — I like the rain.,TOP500
+nieve,snow,Noun,Hay nieve en la montaña. — There's snow on the mountain.,TOP500
+viento,wind,Noun,Hace mucho viento. — It's very windy.,TOP500
+fuego,fire,Noun,¡Cuidado con el fuego! — Careful with the fire!,TOP500
+luz,light,Noun,Apaga la luz. — Turn off the light.,TOP500
+miedo,fear,Noun,Tengo miedo. — I'm scared.,TOP500
+amor,love,Noun,El amor es ciego. — Love is blind.,TOP500
+salud,health,Noun,¡Salud! — Cheers! / Bless you!,TOP500
+dolor,pain,Noun,Tengo dolor de muelas. — I have a toothache.,TOP500
+paz,peace,Noun,Queremos la paz. — We want peace.,TOP500
+rey,king,Noun,El rey vive en Madrid. — The king lives in Madrid.,TOP500
+ley,law,Noun,Es la ley. — It's the law.,TOP500
+gobierno,government,Noun,El gobierno cambió la ley. — The government changed the law.,TOP500
+empresa,company; business,Noun,Trabajo en una empresa grande. — I work at a big company.,TOP500
+precio,price,Noun,¿Cuál es el precio? — What's the price?,TOP500
+cuenta,bill; account,Noun,"La cuenta, por favor. — The bill, please.",TOP500
+llave,key,Noun,¿Dónde están las llaves? — Where are the keys?,TOP500
+papel,paper; role,Noun,Necesito papel y boli. — I need paper and a pen.,TOP500
+mensaje,message,Noun,Te dejé un mensaje. — I left you a message.,TOP500
+noticia,news,Noun,Tengo buenas noticias. — I have good news.,TOP500
+fácil,easy,Adjective,El examen fue fácil. — The exam was easy.,TOP500
+difícil,difficult; hard,Adjective,El español no es difícil. — Spanish isn't hard.,TOP500
+rápido,fast; quick,Adjective,Es un coche rápido. — It's a fast car.,TOP500
+lento,slow,Adjective,El internet está lento. — The internet is slow.,TOP500
+caliente,hot,Adjective,La sopa está caliente. — The soup is hot.,TOP500
+feliz,happy,Adjective,¡Feliz Navidad! — Merry Christmas!,TOP500
+triste,sad,Adjective,¿Por qué estás triste? — Why are you sad?,TOP500
+cansado,tired,Adjective,Estoy muy cansado. — I'm very tired.,TOP500
+enfermo,sick; ill,Adjective,Hoy estoy enfermo. — I'm sick today.,TOP500
+rico,rich; tasty,Adjective,¡Qué rico está! — It's delicious!,TOP500
+pobre,poor,Adjective,Es un país pobre. — It's a poor country.,TOP500
+bonito,pretty; nice,Adjective,¡Qué bonito! — How pretty!,TOP500
+feo,ugly,Adjective,Ese edificio es feo. — That building is ugly.,TOP500
+limpio,clean,Adjective,La casa está limpia. — The house is clean.,TOP500
+sucio,dirty,Adjective,Tienes las manos sucias. — Your hands are dirty.,TOP500
+lleno,full,Adjective,Estoy lleno. — I'm full.,TOP500
+vacío,empty,Adjective,El vaso está vacío. — The glass is empty.,TOP500
+abierto,open,Adjective,¿Está abierto el museo? — Is the museum open?,TOP500
+cerrado,closed,Adjective,La tienda está cerrada. — The shop is closed.,TOP500
+barato,cheap,Adjective,Es muy barato. — It's very cheap.,TOP500
+caro,expensive,Adjective,Ese hotel es caro. — That hotel is expensive.,TOP500
+fuerte,strong,Adjective,Es muy fuerte. — He's very strong.,TOP500
+importante,important,Adjective,Es muy importante. — It's very important.,TOP500
+posible,possible,Adjective,No es posible. — It's not possible.,TOP500
+necesario,necessary,Adjective,No es necesario. — It's not necessary.,TOP500
+lejos,far,Adverb,¿Está lejos? — Is it far?,TOP500
+cerca,near; close,Adverb,Vivo cerca de aquí. — I live near here.,TOP500
+temprano,early,Adverb,Me levanto temprano. — I get up early.,TOP500
+pronto,soon,Adverb,¡Hasta pronto! — See you soon!,TOP500
+despacio,slowly,Adverb,"Habla más despacio, por favor. — Speak more slowly, please.",TOP500
+juntos,together,Adverb,Vamos juntos. — Let's go together.,TOP500
+quizás,maybe; perhaps,Adverb,Quizás mañana. — Maybe tomorrow.,TOP500
+además,besides; also,Adverb,"Además, es barato. — Besides, it's cheap.",TOP500
+dentro,inside,Adverb,Los niños están dentro. — The kids are inside.,TOP500
+fuera,outside,Adverb,Hace frío fuera. — It's cold outside.,TOP500
+delante,in front,Adverb,Está delante del banco. — It's in front of the bank.,TOP500
+detrás,behind,Adverb,El parque está detrás de la iglesia. — The park is behind the church.,TOP500
+arriba,up; upstairs,Adverb,Mi habitación está arriba. — My room is upstairs.,TOP500
+abajo,down; downstairs,Adverb,Te espero abajo. — I'll wait for you downstairs.,TOP500
+izquierda,left,Noun,Gira a la izquierda. — Turn left.,TOP500
+derecha,right,Noun,La farmacia está a la derecha. — The pharmacy is on the right.,TOP500
+veinte,twenty,Numeral,Tengo veinte euros. — I have twenty euros.,TOP500
+treinta,thirty,Numeral,El mes tiene treinta días. — The month has thirty days.,TOP500
+nadie,nobody; no one,Pronoun,No hay nadie en casa. — There's nobody home.,TOP500
+alguien,someone; anybody,Pronoun,¿Hay alguien aquí? — Is anybody here?,TOP500
